@@ -2,8 +2,10 @@
 
 ## Integrantes
 - **Torres Enriquez Braulio Adan**
+**22490366**
   - Desarrollo del motor de compresión y descompresión RLE en ensamblador x86-64 (`pc/main.asm`), manejo de archivos mediante la API de Windows (`CreateFileA`, `ReadFile`, `WriteFile`) y cálculo del ratio de compresión.
 - **Revilla Moraila Joel Alberto**
+- **23490369**
   - Implementación de la comunicación serie bidireccional UART (Win32 DCB en PC y registros `UBRR0`/`UCSR0` en ATmega328P), programación en ensamblador inline AVR (`out` sobre `PORTB`) y armado físico del circuito de 6 LEDs en binario (`arduino/main.ino`).
 
 ## Descripción
