@@ -2,7 +2,7 @@
 
 ## Integrantes
 - **Torres Enriquez Braulio Adan**
-**22490366**
+- **22490366**
   - Desarrollo del motor de compresión y descompresión RLE en ensamblador x86-64 (`pc/main.asm`), manejo de archivos mediante la API de Windows (`CreateFileA`, `ReadFile`, `WriteFile`) y cálculo del ratio de compresión.
 - **Revilla Moraila Joel Alberto**
 - **23490369**
