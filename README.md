@@ -50,7 +50,7 @@ main.exe
 
 
 ## Video de demostración
-[Enlace pendiente]
+https://youtu.be/1HWYM2ogpdc?si=96y_fQXUKXW4KEa0
 
 ## Checkpoints
 - [x] Entrega Final (Semana 16)
